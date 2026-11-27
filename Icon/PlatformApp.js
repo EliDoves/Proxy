@@ -42,11 +42,10 @@
     {"name":"Reddit", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/PlatformApp/Reddit.png"},
     {"name":"SnapChat", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/PlatformApp/SnapChat.png"},
     {"name":"Starbucks", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/PlatformApp/Starbucks.png"},
+    {"name":"Yahoo", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/PlatformApp/Yahoo.png"},
     {"name":"HSBC", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/Finance/HSBC.png"},
     {"name":"PayPay", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/Finance/PayPay.png"},
-    {"name":"PayPay1", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/Finance/PayPay1.png"},
     {"name":"DBS", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/Finance/DBS.png"},
     {"name":"IBKR", "url":"https://raw.githubusercontent.com/EliDoves/Proxy/refs/heads/main/Icon/Finance/IBKR.png"},
-
  ]
 }
