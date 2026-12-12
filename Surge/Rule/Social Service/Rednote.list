@@ -5,6 +5,7 @@ DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednotecdn.com
 IP-CIDR,43.174.250.53/24,no-resolve
 IP-CIDR,8.214.162.195/24,no-resolve
 IP-CIDR,8.214.162.183/24,no-resolve
