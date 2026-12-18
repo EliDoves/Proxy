@@ -18,3 +18,5 @@ DOMAIN,browser-intake-ap1-datadoghq.com
 DOMAIN,browser-intake-ap2-datadoghq.com
 DOMAIN,browser-intake-datadoghq.eu
 DOMAIN,browser-intake-ddog-gov.com
+DOMAIN-SUFFIX,app-analytics-services.com
+# DOMAIN-SUFFIX,app-analytics-services-att.com
