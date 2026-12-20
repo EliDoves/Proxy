@@ -1,5 +1,10 @@
 # 已包含几乎所有已知Apple域名,需要代理的应将规则集放置于该集合之前
-# TOTAL: 1716
+# TOTAL: 1721
+DOMAIN,time.apple.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time-macos.apple.com
+DOMAIN,amp-api.apps.apple.com 
+DOMAIN,amp-api-edge.apps.apple.com
 DOMAIN,amp-api.fitness.apple.com
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
