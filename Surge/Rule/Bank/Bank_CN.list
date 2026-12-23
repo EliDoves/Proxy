@@ -1,7 +1,7 @@
 # === 基金理财 App 专属直连 ===
 # 1. 摩根资产管理（原上投摩根，覆盖 ecmob.cifm.com 等子域）
 DOMAIN-SUFFIX,cifm.com
-
+DOMAIN-SUFFIX,cifm.comnull
 # 2. 南方基金（新老两套域名都在用）
 DOMAIN-SUFFIX,southernfund.com
 DOMAIN-SUFFIX,nffund.com
