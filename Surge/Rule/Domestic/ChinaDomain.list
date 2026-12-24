@@ -2,6 +2,10 @@
 #古茗
 DOMAIN-SUFFIX,gumingnc.com
 DOMAIN-SUFFIX,iguming.net
+#微信
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,sh.wxgateway.com
 DOMAIN,cdn.angruo.com
 DOMAIN,client.amplifi.com
 DOMAIN,download.jetbrains.com
@@ -12,7 +16,6 @@ DOMAIN,origin-a.akamaihd.ne
 DOMAIN,origin-a.akamaihd.net
 DOMAIN,sms.imagetasks.com
 DOMAIN,steamcommunity-a.akamaihd.net
-DOMAIN,weixin.com
 DOMAIN,www.libvideo.com
 DOMAIN,www.yxssp.com
 # Moji辞書系列
