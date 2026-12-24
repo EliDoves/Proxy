@@ -1,4 +1,7 @@
 # China
+#古茗
+DOMAIN-SUFFIX,gumingnc.com
+DOMAIN-SUFFIX,iguming.net
 DOMAIN,cdn.angruo.com
 DOMAIN,client.amplifi.com
 DOMAIN,download.jetbrains.com
@@ -12,6 +15,7 @@ DOMAIN,steamcommunity-a.akamaihd.net
 DOMAIN,weixin.com
 DOMAIN,www.libvideo.com
 DOMAIN,www.yxssp.com
+# Moji辞書系列
 DOMAIN-SUFFIX,mojidict.com
 DOMAIN-SUFFIX,koridict.com
 DOMAIN-SUFFIX,hugecore.net
